@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tianhui (Valerie) Liu</title>
+<meta name="claude:search" content="Personal website and online CV of Tianhui (Valerie) Liu, MSc student in machine learning at the University of Alberta. Light single-page layout with a timeline of experience, publications, education and skills, plus interactive project demos: a loss landscape animation of a theorem on plasticity loss, a game music player with piano roll, a radiology report splitter and a small jumping game.">
+<meta name="description" content="Tianhui (Valerie) Liu works on continual learning, clinical NLP and LLM post-training. MSc in Computing Science, University of Alberta.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="home" href="#summary">Tianhui (Valerie) Liu</a>
+  <nav aria-label="Sections">
+    <a href="#summary" aria-label="Summary"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 20c.6-4 3.4-6 7-6s6.4 2 7 6"/></svg><span>Summary</span></a>
+    <a href="#experience" aria-label="Experience"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg><span>Experience</span></a>
+    <a href="#projects" aria-label="Projects"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg><span>Projects</span></a>
+    <a href="#publications" aria-label="Publications"><svg viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg><span>Publications</span></a>
+    <a href="#education" aria-label="Education"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><span>Education</span></a>
+    <a href="#skills" aria-label="Skills"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><span>Skills</span></a>
+  </nav>
+</div></header>
+
+<main id="main" class="wrap">
+<div class="hero" id="summary">
+  <div>
+    <h1>Tianhui (Valerie) Liu</h1>
+    <p class="zh" lang="zh">刘天慧</p>
+    <p class="sum">I am a master's student in Computing Science at the University of Alberta, co-supervised by Lili Mou and Yan Yuan. I study why neural networks lose the ability to keep learning, and found that abrupt task changes contribute to it (ICLR 2027). I also led the effort to build and deploy a clinical NLP pipeline that finds brain metastases in radiology reports for cancer surveillance (JCO Clinical Cancer Informatics). On my own time I post-train small language models for a game music agent.</p>
+    <ul class="links">
+      <li><a href="#projects"><svg viewBox="0 0 24 24"><path d="M7 5v14l11-7z"/></svg>Project demos</a></li>
+      <li><a href="https://github.com/valerie-lth"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/valerie-liu-2a4b33177/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5c0-3 4.5-3.5 4.5 0V17"/></svg>LinkedIn</a></li>
+      <li><a href="mailto:tianhui6@ualberta.ca"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>tianhui6@ualberta.ca</a></li>
+    </ul>
+  </div>
+  <img src="assets/img/portrait.webp" width="196" height="196" alt="Portrait of Tianhui (Valerie) Liu">
+</div>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="job"><div class="mark" aria-hidden="true">UA</div><div>
+    <div class="row"><h3>University of Alberta</h3><span class="when">Sep 2023 – Present</span></div>
+    <p class="muted">Edmonton, Canada</p>
+    <div class="role">
+      <div class="row"><h4>Graduate Research Assistant, Clinical NLP</h4><time>Sep 2023 – Present</time></div>
+      <details open><summary>Details</summary><ul class="b">
+        <li>Led the effort to build and deploy a Bio_ClinicalBERT pipeline that detects brain metastases developed post-diagnosis in free-text radiology reports, which cancer registries rarely record. It supports cancer surveillance in British Columbia and cuts manual review by about 80%.</li>
+        <li>Built the labeled set without knowing the data distribution, through three rounds of sampling and manual labeling, and estimated recall with sample weights.</li>
+        <li>Added multiprocessing so that millions of reports are processed in under a minute, and worked with health agencies in Alberta, Ontario and British Columbia under strict data governance.</li>
+        <li><a href="#clinical">See the project</a></li>
+      </ul></details>
+    </div>
+    <div class="role">
+      <div class="row"><h4>Thesis Research, Loss of Plasticity in Neural Networks</h4><time>Dec 2024 – Present</time></div>
+      <details open><summary>Details</summary><ul class="b">
+        <li>Showed theoretically and empirically that abrupt task changes contribute to plasticity loss. Gradual transitions reduce it on an MLP, ResNet-18 and T5, matching or exceeding the best of five regularization and reset baselines on most benchmarks.</li>
+        <li>Extended the study to reinforcement learning, where the drop in return comes from the agent's own data and targets rather than from the network.</li>
+        <li>Ran the experiments as many parallel single-GPU jobs on Compute Canada with Slurm.</li>
+        <li><a href="#plasticity">See the theorem demo</a></li>
+      </ul></details>
+    </div>
+  </div></article>
+  <article class="job"><div class="mark" aria-hidden="true">HW</div><div>
+    <div class="row"><h3>Huawei Technologies</h3><span class="when">Two terms, 8 months</span></div>
+    <p class="muted">Waterloo, Canada</p>
+    <div class="role">
+      <div class="row"><h4>R&amp;D Security Engineer Intern</h4><time>Jan – Apr and Aug – Dec 2022</time></div>
+      <details><summary>Details</summary><ul class="b">
+        <li>Extended an attribute-based encryption policy engine in C/C++ and Java (JNI) on Linux.</li>
+        <li>Wrote secure file-transfer policies in ODRL that compile automatically to C, following the IDS-RAM standard.</li>
+      </ul></details>
+    </div>
+  </div></article>
+  <article class="job"><div class="mark" aria-hidden="true">HIT</div><div>
+    <div class="row"><h3>Harbin Institute of Technology</h3><span class="when">4 months</span></div>
+    <p class="muted">Harbin, China</p>
+    <div class="role">
+      <div class="row"><h4>NLP Research Intern</h4><time>May – Aug 2021</time></div>
+      <details><summary>Details</summary><ul class="b"><li>Fine-tuned BERT for document-grounded dialogue generation in PyTorch.</li></ul></details>
+    </div>
+  </div></article>
+  <article class="job"><div class="mark" aria-hidden="true">BD</div><div>
+    <div class="row"><h3>ByteDance</h3><span class="when">5 months</span></div>
+    <p class="muted">Lark, Beijing, China</p>
+    <div class="role">
+      <div class="row"><h4>Back-end Developer Intern</h4><time>Aug – Dec 2020</time></div>
+      <details><summary>Details</summary><ul class="b"><li>Integrated Lark with the internal workforce management systems of five on-premise enterprise clients, deploying organization sync and single sign-on with Java and Spring Boot.</li></ul></details>
+    </div>
+  </div></article>
+  <article class="job"><div class="mark" aria-hidden="true">CGI</div><div>
+    <div class="row"><h3>CGI</h3><span class="when">4 months</span></div>
+    <p class="muted">Toronto, Canada</p>
+    <div class="role">
+      <div class="row"><h4>Back-end Developer Intern</h4><time>Jan – Apr 2020</time></div>
+      <details><summary>Details</summary><ul class="b"><li>Deployed asynchronous messaging models with the Solace PubSub+ event broker, using Java and Docker.</li></ul></details>
+    </div>
+  </div></article>
+  <article class="job"><div class="mark" aria-hidden="true">IF</div><div>
+    <div class="row"><h3>International Financial Data Services</h3><span class="when">4 months</span></div>
+    <p class="muted">Toronto, Canada</p>
+    <div class="role">
+      <div class="row"><h4>R&amp;D Developer Intern</h4><time>May – Aug 2019</time></div>
+      <details><summary>Details</summary><ul class="b"><li>Ran ETL on millions of records from MySQL to PostgreSQL with CloverDX, and built a financial report interface in Angular and TypeScript.</li></ul></details>
+    </div>
+  </div></article>
+</section>
+
+<section id="projects">
+  <h2>Projects and demos</h2>
+
+  <article class="proj" id="plasticity">
+    <div class="row"><h3>Do neural networks lose plasticity in gradually changing tasks?</h3><span class="when">ICLR 2027</span></div>
+    <p class="tools">PyTorch, Slurm. <a href="https://openreview.net/forum?id=hip2PfZSRg">OpenReview</a>, <a href="https://arxiv.org/abs/2602.09234">arXiv</a>, <a href="https://github.com/valerie-lth/plasticity-gradual">code</a></p>
+    <p>Networks trained on a sequence of tasks gradually lose the ability to learn new ones. Most studies of this effect switch tasks abruptly. We ask what happens when the same change is spread over many small steps.</p>
+
+    <div class="demo">
+      <h4>What the theorem says: small steps keep the parameters inside a moving basin</h4>
+      <p class="muted">The new task turns the loss landscape by 125°. Both runs start at the old minimizer and take the same number of gradient descent steps.</p>
+      <div class="two">
+        <figure><canvas id="abrupt" role="img" aria-label="Abrupt change: gradient descent ends in the wrong basin"></canvas><figcaption><b>One abrupt change</b><span id="cap-abrupt"></span></figcaption></figure>
+        <figure><canvas id="gradual" role="img" aria-label="Gradual change: gradient descent follows the minimizer"></canvas><figcaption><b id="grad-title">20 small changes</b><span id="cap-gradual"></span></figcaption></figure>
+      </div>
+      <div class="ctl">
+        <button class="btn" id="play-thm" type="button">Play</button>
+        <label for="steps">Steps on the right <input type="range" id="steps" min="1" max="50" value="20"> <output id="steps-out" for="steps">20</output></label>
+      </div>
+      <ul class="key">
+        <li><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="6" fill="#e8502f" stroke="#fff" stroke-width="2"/></svg>Parameters and their path</li>
+        <li><svg viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="#17181d" stroke-width="2.5"/></svg>Minimizer <i>x</i>* of the current task</li>
+        <li><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="7" fill="none" stroke="#17181d" stroke-width="1.6" stroke-dasharray="3 2.5"/></svg>Region where the loss is strongly convex</li>
+      </ul>
+      <p class="thm"><b>Theorem 3.7 (informal).</b> Let each small change be a near-identity linear map of the loss, <i>f<sub>t</sub></i>(<b>x</b>) = <i>f</i><sub><i>t</i>−1</sub>(<b>W</b><sub><i>t</i></sub><b>x</b>). If <i>f</i><sub>0</sub> is smooth and strongly convex within radius <i>r</i> of its minimizer, and ‖<b>I</b> − <b>W</b><sub><i>t</i></sub>‖ ≤ (<i>r</i> − <i>c</i>) / (2(<i>r</i> − <i>c</i>) + ‖<b>x</b>*<sub><i>t</i>−1</sub>‖) for some 0 &lt; <i>c</i> &lt; <i>r</i>, then gradient descent with a small enough learning rate converges to the new minimizer <b>x</b>*<sub><i>t</i></sub> = <b>W</b><sub><i>t</i></sub><sup>−1</sup><b>x</b>*<sub><i>t</i>−1</sub> after every change.</p>
+      <p class="note">This is a two-parameter toy loss that meets the theorem's assumptions, not a neural network. Here the bound allows at most 9.4° per step, so 14 or more steps are guaranteed to work. The condition is sufficient but not necessary, and on this surface 4 steps are already enough.</p>
+    </div>
+
+    <div class="demo">
+      <h4>In real networks, finer steps preserve more plasticity</h4>
+      <p class="muted">As the step size <i>s</i> shrinks, accuracy holds for longer. An abrupt change (<i>s</i> = 1) collapses, while 50 steps per transition (<i>s</i> = 0.02) stay near perfect on Random MNIST. Every setting has the same training budget.</p>
+      <img class="paperfig" src="assets/img/granularity.webp" width="1815" height="577" alt="Two line charts of accuracy over 50 tasks for step sizes 1, 0.5, 0.1, 0.05 and 0.02 on Random MNIST and Bigram Cipher. Smaller steps stay higher.">
+      <p class="note">Figure 5 of the paper. Left, output interpolation on Random MNIST with an MLP. Right, task sampling on Bigram Cipher with T5-small. Shading shows the standard deviation.</p>
+      <details><summary>What changes in reinforcement learning</summary>
+        <p>In our preliminary RL experiments the network is not the main problem. PPO stops exploring as its action noise σ shrinks, and resetting σ alone at each task change solves the most tasks.</p>
+        <div class="bars" role="img" aria-label="Tasks solved out of 490: abrupt 372, policy reset 463, L2 477, sigma reset 484">
+          <span>No mitigation</span><i style="width:75.9%"></i><b>372</b>
+          <span>Policy reset</span><i style="width:94.5%"></i><b>463</b>
+          <span>L2</span><i style="width:97.3%"></i><b>477</b>
+          <span>σ reset only</span><i class="hot" style="width:98.8%"></i><b>484</b>
+        </div>
+        <p class="note">Tasks solved out of 490 in a point-mass maze with changing friction, over 10 seeds. In SAC on cartpole, the decline comes from the critic overestimating values: return falls from 723 on task 2 to 250 on task 10, and twin critics remove the decline.</p>
+      </details>
+    </div>
+  </article>
+
+  <article class="proj" id="music">
+    <div class="row"><h3>Game music agent</h3><span class="when">Since Oct 2026</span></div>
+    <p class="tools">PyTorch, Qwen2.5, MuQ-MuLan, MIDI-LLM, FastAPI. <a href="https://github.com/valerie-lth/game-music">Code and design log</a></p>
+    <p>Indie developers rarely describe music in technical terms. This project turns a vague request into background music that loops in a game.</p>
+    <div class="demo">
+      <h4>Listen to a generation</h4>
+      <div class="tabs" id="clips" role="group" aria-label="Clips"></div>
+      <p><span class="muted">Request</span><br><b id="req"></b></p>
+      <p class="muted" id="det" style="margin:4px 0 14px"></p>
+      <canvas id="roll" role="img" aria-label="Piano roll of the clip. Click to seek."></canvas>
+      <div class="ctl"><button class="btn" id="play-music" type="button">Play</button><span id="time"></span><ul class="key" id="track-key" style="margin:0"></ul></div>
+      <audio id="audio" preload="none" loop></audio>
+      <p class="note" id="src-note"></p>
+    </div>
+    <ol class="steps">
+      <li><b>Plan</b>A 1.5B model turns the request into search queries, things to avoid and feature levels</li>
+      <li><b>Retrieve</b>Text-to-audio search over 3,325 licensed tracks finds references</li>
+      <li><b>Compose</b>MIDI-LLM writes several candidates from a caption</li>
+      <li><b>Check</b>Programs drop broken pieces and unwanted instruments, then rank the rest</li>
+      <li><b>Render</b>A SoundFont plays the notes, and the piece is cut at a bar line so it loops</li>
+    </ol>
+    <ul class="b">
+      <li><b>Distillation made the planner smaller and slightly better.</b> A LoRA-tuned Qwen2.5-1.5B scored 0.90 on 259 held-out synthetic requests against 0.85 for its 7B teacher, and GPU memory fell from 15.2 to 3.4 GB.</li>
+      <li><b>GRPO then found a loophole in my reward.</b> The model scored 0.97 on synthetic requests but wrote no constraints for 36 of 51 real ones, because the reward only punished wrong constraints and not missing ones. After I fixed the reward, that fell to 0 of 51.</li>
+      <li><b>Generation quality is still the weakest part.</b> In the latest blind listening round, neither clip was usable in 48% of 103 pairs, mostly because the mood was wrong.</li>
+    </ul>
+  </article>
+
+  <article class="proj" id="clinical">
+    <div class="row"><h3>Finding brain metastases in radiology reports</h3><span class="when">JCO Clinical Cancer Informatics</span></div>
+    <p class="tools">PyTorch, Transformers, Bio_ClinicalBERT. <a href="https://www.medrxiv.org/content/10.64898/2026.06.10.26355415v1">Preprint</a>, <a href="https://github.com/valerie-lth/BM-NLP">code</a></p>
+    <p>Cancer registries rarely record brain metastases that develop after diagnosis, but radiology reports mention them. The pipeline reads the Findings and Impression sections with two fine-tuned models and averages their probabilities.</p>
+    <div class="demo">
+      <h4>Using both sections catches more cases than either one alone</h4>
+      <div class="bars" role="img" aria-label="Sensitivity: Findings only 67.8 percent, Impression only 74.2 percent, both 88.8 percent">
+        <span>Findings only</span><i style="width:67.8%"></i><b>67.8%</b>
+        <span>Impression only</span><i style="width:74.2%"></i><b>74.2%</b>
+        <span>Both, averaged</span><i class="hot" style="width:88.8%"></i><b>88.8%</b>
+      </div>
+      <p class="note">Sensitivity on internal validation (1,833 reports from 357 patients). At the threshold of 0.4, precision is 49.9%, so people still review the flagged reports. External sensitivity was 91.8% in Ontario and 72.6% in British Columbia. Numbers are from the medRxiv preprint.</p>
+    </div>
+    <div class="demo">
+      <h4>Try the first step: splitting a report</h4>
+      <p class="muted">This report is made up. Edit it and the sections update. Everything stays in your browser.</p>
+      <textarea id="report" aria-label="Radiology report" spellcheck="false">MRI BRAIN WITH CONTRAST
+Clinical history: Lung cancer, new headaches.
+
+FINDINGS: There is a 9 mm enhancing lesion in the left frontal lobe with mild surrounding edema. A second 4 mm focus is seen in the right cerebellum. No midline shift. The ventricles are normal in size.
+
+IMPRESSION: Two enhancing lesions, suspicious for metastatic disease. Short-interval follow-up is recommended.
+
+Dictated by: Dr. Example</textarea>
+      <div class="split" aria-live="polite"><div><b>Findings, to model 1</b><span id="r-find"></span></div><div><b>Impression, to model 2</b><span id="r-imp"></span></div></div>
+      <p class="note">A JavaScript port of the cleaning and section rules in <a href="https://github.com/valerie-lth/BM-NLP/blob/main/data_utils.py">data_utils.py</a>. The models themselves do not run here because the trained weights are not in the public repository. Not for clinical use.</p>
+    </div>
+  </article>
+
+  <article class="proj" id="clip">
+    <div class="row"><h3>Language-steered visual grounding with CLIP</h3></div>
+    <p class="tools">PyTorch, CLIP, PPO</p>
+    <p>Can CLIP teach a reinforcement learning agent a spatial relation that carries over to new scenes? I tested this on a jumping task where the agent must jump at one exact distance from the obstacle.</p>
+    <div class="demo">
+      <h4>Play the task: one distance works, everywhere</h4>
+      <div class="jump">
+        <div><canvas id="game" width="256" height="256" role="img" aria-label="Jumping task. A white block runs toward a grey obstacle."></canvas>
+          <div class="ctl" style="margin-top:14px"><button class="btn" id="jump" type="button">Start</button><button class="btn alt" id="newlay" type="button">New layout</button></div>
+          <p id="jmsg" aria-live="polite">Press Start, then jump when the gap is 9 pixels.</p></div>
+        <div><canvas id="map" role="img" aria-label="Grid of all 1,394 layouts with the 6 training layouts marked"></canvas>
+          <p class="note">All 1,394 layouts, by obstacle position (across) and floor height (up). <b style="color:#c2452d">Red</b> marks the 6 used for training. The other 1,388 are the test. Click a cell to play it.</p></div>
+      </div>
+      <p class="note">Rebuilt for this page with the same layouts and the same 9-pixel rule as the experiments.</p>
+    </div>
+    <ul class="b">
+      <li><b>Whole-image CLIP descriptions rarely captured the relation.</b> Across 35 PPO agents trained with CLIP-derived language targets and tested on 1,388 unseen scenes, they picked the right relation only 16% of the time.</li>
+      <li><b>Dense patch-text heatmaps located the objects well.</b> With CLIP ViT-L/14 both objects were within 5 pixels in 88 to 99.9% of frames, and the distance between them tracked the true distance (Spearman ρ = 0.73).</li>
+      <li><b>Only appearance words worked.</b> Queries such as "a white square" found the object, and role words such as "the obstacle" failed.</li>
+    </ul>
+  </article>
+
+  <article class="proj" id="unlearning">
+    <div class="row"><h3>Knowledge unlearning attack</h3><span class="when">Course project, Oct – Dec 2023</span></div>
+    <p class="tools">PyTorch. <a href="https://github.com/valerie-lth/knowledge-unlearning-attack">Code</a>, built on the code of <a href="https://arxiv.org/abs/2210.01504">Jang et al. (2022)</a></p>
+    <p>Gradient-ascent unlearning tries to make a language model forget selected training samples. We showed that the samples can still be identified after unlearning by their unusually low perplexity, so the method can leak the information it was meant to remove.</p>
+  </article>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <article class="pub"><div class="v">ICLR<small>2027</small></div><div>
+    <h3><a href="https://openreview.net/forum?id=hip2PfZSRg">Do Neural Networks Lose Plasticity in Gradually Changing Tasks?</a></h3>
+    <p><strong>Tianhui Liu</strong>, Lili Mou</p>
+    <p>International Conference on Learning Representations. <a href="https://arxiv.org/abs/2602.09234">arXiv</a></p></div></article>
+  <article class="pub"><div class="v">JCO CCI<small>Accepted 2026</small></div><div>
+    <h3><a href="https://www.medrxiv.org/content/10.64898/2026.06.10.26355415v1">Natural Language Processing Based Solution for Labeling Brain Metastasis Identified in Radiology Reports</a></h3>
+    <p><strong>Tianhui Liu</strong>, Yu Tong Han, Hanxiao Zuo, Sunit Das, Hui-Ming Lin, Errol Colak, Marco Istasy, Aly Muhammad Ladak, Jean Claude Bigenimana, Lovedeep Gondara, Jonathan Simkin, Jaimie Lee, Daniel Roozbeh, Alan Nichol, Jacob Easaw, Emily Walker, Stephen Yip, Lili Mou, Yan Yuan</p>
+    <p>JCO Clinical Cancer Informatics. The link goes to the medRxiv preprint.</p></div></article>
+  <article class="pub"><div class="v">NAACCR<small>2025</small></div><div>
+    <h3>Estimating the Incidence Rate of Post-diagnosis Brain Metastases</h3>
+    <p>Hanxiao Zuo, <strong>Tianhui Liu</strong>, Zorina Han, Lili Mou, Yan Yuan</p>
+    <p>NAACCR Annual Conference, Hartford, USA. Poster.</p></div></article>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu"><div class="row"><h3>University of Alberta</h3><span class="when">2023 – 2027 (expected)</span></div>
+    <h4>MSc in Computing Science, thesis-based</h4>
+    <p class="muted">Co-supervised by Lili Mou and Yan Yuan. Thesis on loss of plasticity and clinical NLP.</p></div>
+  <div class="edu"><div class="row"><h3>University of Waterloo</h3><span class="when">2018 – 2023</span></div>
+    <h4>Honours Computer Science, Co-op, Artificial Intelligence Option</h4></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd><span>Python</span><span>Java</span><span>C/C++</span><span>SQL</span><span>English</span><span>Mandarin</span></dd>
+    <dt>Machine learning</dt><dd><span>PyTorch</span><span>Hugging Face Transformers</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span></dd>
+    <dt>LLM post-training</dt><dd><span>SFT</span><span>LoRA</span><span>GRPO</span><span>Distillation</span></dd>
+    <dt>Research</dt><dd><span>Continual learning</span><span>Reinforcement learning (PPO, SAC)</span><span>Large language models</span><span>Vision-language models</span></dd>
+    <dt>Tools</dt><dd><span>Git</span><span>Linux</span><span>Docker</span><span>Slurm</span><span>FastAPI</span><span>Claude Code</span></dd>
+  </dl>
+</section>
+</main>
+<footer><div class="wrap row"><span>Last updated December 2026</span><span>© 2026 Tianhui Liu</span></div></footer>
+<script src="assets/js/theorem-sim.js"></script>
+<script src="assets/js/demos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
